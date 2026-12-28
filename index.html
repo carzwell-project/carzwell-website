@@ -4,7 +4,8 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
 <meta name="color-scheme" content="light dark"/>
-<link rel="icon" href="data:,"/>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png"/>
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png"/>
 <title>The Carzwell Project — Essays, Art &amp; Service</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,800;1,6..72,400&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -20,7 +21,9 @@ a{color:var(--green)}img{max-width:100%;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .navin{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
-.brand{font-family:"Newsreader",serif;font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none}
+.brand{font-family:"Newsreader",serif;font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:11px}
+.brand img{height:44px;width:auto;border-radius:9px}
+.footlogo{height:72px;width:auto;border-radius:10px;margin-bottom:14px}
 .brand span{color:var(--rust)}
 .links{display:flex;gap:4px;flex-wrap:wrap}
 .links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem;padding:10px 12px;border-radius:999px}
@@ -80,7 +83,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 </style>
 </head>
 <body>
-<nav><div class="wrap navin"><a class="brand" href="#top">The Carzwell <span>Project</span></a><div class="links"><a href="#essays">Essays</a><a href="#photography">Photography</a><a href="#buildlog">Build Log</a><a href="#projects">Projects</a><a href="#launch">Launch Week</a></div></div></nav>
+<nav><div class="wrap navin"><a class="brand" href="#top"><img src="assets/logo.jpg" alt="The Carzwell Project logo — a watercolor painting of one of Bill Carlson's stone balances"/>The Carzwell <span>Project</span></a><div class="links"><a href="#essays">Essays</a><a href="#photography">Photography</a><a href="#buildlog">Build Log</a><a href="#projects">Projects</a><a href="#launch">Launch Week</a></div></div></nav>
 
 <main id="top" class="wrap">
 <div class="hero">
@@ -169,7 +172,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 <p class="credit">Like the retired hunters of the Clan who took up the sling — a man who walked away from tech ten years ago, finding his purpose again in the work itself.</p>
 </section>
 </main>
-<footer><div class="wrap"><p><strong>The Carzwell Project</strong> · Fort Atkinson, Wisconsin · Named in 2017 from Derek Plunkett's nickname for Bill — “Carswell,” a play on Carlson.</p><p>Credit line, on every draft and published piece: <strong>Marlowe and Bill, Thinking Larger</strong>.</p><p>Preview build — December 27, 2026 · Public launch January 1, 2027 at www.thecarzwellproject.com</p></div></footer>
+<footer><div class="wrap"><img class="footlogo" src="assets/logo.jpg" alt="The Carzwell Project logo — a watercolor painting of one of Bill Carlson's stone balances"/><p><strong>The Carzwell Project</strong> · Fort Atkinson, Wisconsin · Named in 2017 from Derek Plunkett's nickname for Bill — “Carswell,” a play on Carlson.</p><p>Credit line, on every draft and published piece: <strong>Marlowe and Bill, Thinking Larger</strong>.</p><p>Preview build — December 27, 2026 · Public launch January 1, 2027 at www.thecarzwellproject.com</p></div></footer>
 <script>
 (function(){
  var target=new Date('2027-01-01T00:00:00-06:00').getTime();
